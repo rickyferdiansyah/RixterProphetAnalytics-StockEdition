@@ -1,1 +1,1 @@
-Deployed in Streamlit : https://rixterprophetanalytics-stockedition.streamlit.app/
+Deployed on Streamlit : https://rixterprophetanalytics-stockedition.streamlit.app/
